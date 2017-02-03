@@ -7,3 +7,8 @@
 - createParameter(Parameter **p**)
 - updateParameter(Parameter **p**)
 - deleteParameter(long **paramterId**)
+- readAgeRanges()
+- createAgeRange(AgeRange **ageRangeToSave**)
+- updateAgeRange(AgeRange **ageRangeToUpdate**)
+- deleteAgeRange(long **ageRangeId**)
+
