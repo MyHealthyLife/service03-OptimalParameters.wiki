@@ -2,7 +2,7 @@
 ## API documentation:
 
 - readOptimalParameters()
-- readOptimalParameters(int **age**)
+- readOptimalParameters(int **age**, String **Sex**)
 - readOptimalParameters(int **age**, String **parameterName**, String **Sex**)
 - createParameter(Parameter **p**)
 - updateParameter(Parameter **p**)
