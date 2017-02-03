@@ -1,1 +1,9 @@
-Welcome to the service03-OptimalParameters wiki!
+# Optimal Parameters based on Age
+## API documentation:
+
+- readOptimalParameters()
+- readOptimalParameters(int **age**)
+- readOptimalParameters(int **age**, String **parameterName**, String **Sex**)
+- createParameter(Parameter **p**)
+- updateParameter(Parameter **p**)
+- deleteParameter(long **paramterId**)
