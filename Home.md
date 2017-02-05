@@ -12,18 +12,28 @@ This method return a list of [Parameter](https://github.com/MyHealthyLife/servic
 
 ***
 
-- readOptimalParameters(int **age**, String **Sex**):
+- readOptimalParametersByAgeAndSex(int **age**, String **Sex**):
 
 This method returns a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) object filtered by sex and age.
 
 ####Input parameters:
-- **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding paramters-
+- **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding parameters.
 - **sex**: The sex of the person, "M" for male of "F" for female.
 
 ***
 
 
-- readOptimalParameters(int **age**, String **parameterName**, String **Sex**)
+- readOptimalParametersByAgeAndSex(int **age**, String **parameterName**, String **Sex**):
+
+This method returns a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) object filtered by sex, age and name of the parameter:
+
+####Input parameters:
+- **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding parameters.
+- **sex**: The sex of the person, "M" for male of "F" for female.
+- **parameterName**: the name of the parameter, e.g. "steps".
+
+***
+
 - createParameter(Parameter **p**)
 - updateParameter(Parameter **p**)
 - deleteParameter(long **paramterId**)
