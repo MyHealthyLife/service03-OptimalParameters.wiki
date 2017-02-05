@@ -35,8 +35,35 @@ This method returns a list of [Parameter](https://github.com/MyHealthyLife/servi
 ***
 
 - createParameter(Parameter **p**)
+
+Save a new parameter into the database.
+
+####Input parameters:
+
+- **p**: the parameter to save.
+
+***
+
 - updateParameter(Parameter **p**)
+
+Update an already existing parameter
+
+####Input parameters:
+
+- **p**: parameter to update.
+
+***
+
 - deleteParameter(long **paramterId**)
+
+delete a parameter from database
+
+####Input parameters:
+
+- **parameterId**: the id of the parameter to delete.
+
+***
+
 - readAgeRanges()
 - createAgeRange(AgeRange **ageRangeToSave**)
 - updateAgeRange(AgeRange **ageRangeToUpdate**)
