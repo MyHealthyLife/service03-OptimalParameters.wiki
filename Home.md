@@ -24,6 +24,6 @@ Look at: [https://service03-optimalparameters.herokuapp.com/ws/optimal_paramters
 
 ##Object description:
 
-- ### <a name="parameter"></a>Paramter
+- <a name="parameter"></a>Paramter
 - AgeRange
 
