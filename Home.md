@@ -101,5 +101,10 @@ Delete an [AgeRange](#agerange) object.
 ##Object description:
 
 - <a name="parameter"></a>Parameter
-- <a name="agerange"></a>AgeRange
+
+***
+
+- <a name="agerange"></a>AgeRange:
+
+This object contain two integer one which indicates the age which the range start for and the age which the rage reach
 
