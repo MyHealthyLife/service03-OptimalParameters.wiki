@@ -8,13 +8,13 @@ Look at: [https://service03-optimalparameters.herokuapp.com/ws/optimal_paramters
 
 - readOptimalParameters():
 
-This method return a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) objects which contains all the parameters available in the database.
+This method return a list of [Parameter](#parameter) objects which contains all the parameters available in the database.
 
 ***
 
 - readOptimalParametersByAgeAndSex(int **age**, String **Sex**):
 
-This method returns a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) object filtered by sex and age.
+This method returns a list of [Parameter](#parameter) object filtered by sex and age.
 
 *Input parameters*:
 - **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding parameters.
@@ -25,7 +25,7 @@ This method returns a list of [Parameter](https://github.com/MyHealthyLife/servi
 
 - readOptimalParametersByAgeAndSex(int **age**, String **parameterName**, String **Sex**):
 
-This method returns a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) object filtered by sex, age and name of the parameter:
+This method returns a list of [Parameter](#parameter) object filtered by sex, age and name of the parameter:
 
 *Input parameters:*
 - **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding parameters.
@@ -71,8 +71,32 @@ This methods return the list of [AgeRange](#agerange) object available in the da
 ***
 
 - createAgeRange(AgeRange **ageRangeToSave**)
+
+This method stores a new [AgeRange](#agerange) object in the database
+
+*Input parameters:*
+
+***
+
 - updateAgeRange(AgeRange **ageRangeToUpdate**)
+
+This method updates an already existing [AgeRange](#agerange) object
+
+*Input parameters:*
+
+- **ageRangeToUpdate**: AgeRange object which will be updated.
+
+***
+
 - deleteAgeRange(long **ageRangeId**)
+
+Delete an [AgeRange](#agerange) object.
+
+*Input parameters:*
+
+- **ageRangeId**: the id of the object to delete.
+
+***
 
 ##Object description:
 
