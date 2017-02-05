@@ -7,6 +7,7 @@ Look at: [https://service03-optimalparameters.herokuapp.com/ws/optimal_paramters
 ## API documentation:
 
 - readOptimalParameters():
+
    This method returns the list of available parameter. It return a list of Parameter objects
 
 ***
