@@ -1,7 +1,16 @@
-# Optimal Parameters based on Age
+# Optimal Parameters based on Age:
+
+This service provide a series of optimal parameter based on age and sex of a person. For an instance, it can be used for retrieving the optimal blood pressure for a male person who are 28 years old. This service exposes a series of method to read and update this parameters through a *SOAP* interface.
+
+Look at: [https://service03-optimalparameters.herokuapp.com/ws/optimal_paramters?wsdl](https://service03-optimalparameters.herokuapp.com/ws/optimal_paramters?wsdl) for the WSDL document.
+
 ## API documentation:
 
-- readOptimalParameters()
+- readOptimalParameters():
+   This method returns the list of available parameter. It return a list of Parameter objects
+
+***
+
 - readOptimalParameters(int **age**, String **Sex**)
 - readOptimalParameters(int **age**, String **parameterName**, String **Sex**)
 - createParameter(Parameter **p**)
@@ -11,4 +20,9 @@
 - createAgeRange(AgeRange **ageRangeToSave**)
 - updateAgeRange(AgeRange **ageRangeToUpdate**)
 - deleteAgeRange(long **ageRangeId**)
+
+##Object description:
+
+- Paramter
+- AgeRange
 
