@@ -65,12 +65,17 @@ delete a parameter from database
 ***
 
 - readAgeRanges()
+
+This methods return the list of [AgeRange](#agerange) object available in the database
+
+***
+
 - createAgeRange(AgeRange **ageRangeToSave**)
 - updateAgeRange(AgeRange **ageRangeToUpdate**)
 - deleteAgeRange(long **ageRangeId**)
 
 ##Object description:
 
-- <a name="parameter"></a>Paramter
-- AgeRange
+- <a name="parameter"></a>Parameter
+- <a name="agerange"></a>AgeRange
 
