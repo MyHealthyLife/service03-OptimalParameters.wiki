@@ -8,7 +8,7 @@ Look at: [https://service03-optimalparameters.herokuapp.com/ws/optimal_paramters
 
 - readOptimalParameters():
 
-   This method returns the list of available parameter. It return a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) objects.
+This method return a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) objects which contains all the parameters available in the database.
 
 ***
 
