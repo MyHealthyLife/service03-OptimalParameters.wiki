@@ -16,7 +16,7 @@ This method return a list of [Parameter](https://github.com/MyHealthyLife/servic
 
 This method returns a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) object filtered by sex and age.
 
-Input parameters:
+####Input parameters:
 - **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding paramters-
 - **sex**: The sex of the person, "M" for male of "F" for female.
 
