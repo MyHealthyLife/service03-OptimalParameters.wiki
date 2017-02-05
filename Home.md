@@ -16,7 +16,7 @@ This method return a list of [Parameter](https://github.com/MyHealthyLife/servic
 
 This method returns a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) object filtered by sex and age.
 
-####Input parameters:
+*Input parameters*:
 - **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding parameters.
 - **sex**: The sex of the person, "M" for male of "F" for female.
 
@@ -27,7 +27,7 @@ This method returns a list of [Parameter](https://github.com/MyHealthyLife/servi
 
 This method returns a list of [Parameter](https://github.com/MyHealthyLife/service03-OptimalParameters/wiki/Home#parameter) object filtered by sex, age and name of the parameter:
 
-####Input parameters:
+*Input parameters:*
 - **age**: the age for the filtering process. The service check in which age range this age falls and return the corresponding parameters.
 - **sex**: The sex of the person, "M" for male of "F" for female.
 - **parameterName**: the name of the parameter, e.g. "steps".
@@ -38,7 +38,7 @@ This method returns a list of [Parameter](https://github.com/MyHealthyLife/servi
 
 Save a new parameter into the database.
 
-####Input parameters:
+*Input parameters:*
 
 - **p**: the parameter to save.
 
@@ -48,7 +48,7 @@ Save a new parameter into the database.
 
 Update an already existing parameter
 
-####Input parameters:
+*Input parameters:*
 
 - **p**: parameter to update.
 
@@ -58,7 +58,7 @@ Update an already existing parameter
 
 delete a parameter from database
 
-####Input parameters:
+*Input parameters:*
 
 - **parameterId**: the id of the parameter to delete.
 
