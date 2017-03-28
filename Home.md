@@ -11,7 +11,24 @@ Look at: [https://service03-optimalparameters.herokuapp.com/ws/optimal_paramters
 This method return a list of [Parameter](#parameter) objects which contains all the parameters available in the database.
 
 ***
+- readOptimalParametersBySex(String **sex**):
 
+This method returns a list of [Parameter](#parameter) object filtered by sex.
+
+*Input parameters*:
+- **sex**: The sex of the person, "M" for male of "F" for female.
+
+***
+- readOptimalParametersBySexAngAgeRange(String **sex**, int **ageFrom**, int **ageTo**)
+
+This method returns a list of [Parameter](#parameter) object filtered by sex and a specific age range.
+
+*Input parameters*:
+- **sex**: The sex of the person, "M" for male of "F" for female.
+- **ageFrom**: the age which the age range starts from;
+- **ageTo**: the age which the age range stops.
+
+***
 - readOptimalParametersByAgeAndSex(int **age**, String **Sex**):
 
 This method returns a list of [Parameter](#parameter) object filtered by sex and age.
@@ -23,7 +40,7 @@ This method returns a list of [Parameter](#parameter) object filtered by sex and
 ***
 
 
-- readOptimalParametersByAgeAndSex(int **age**, String **parameterName**, String **Sex**):
+- readOptimalParametersByNameAgeAndSex(int **age**, String **parameterName**, String **Sex**):
 
 This method returns a list of [Parameter](#parameter) object filtered by sex, age and name of the parameter:
 
