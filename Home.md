@@ -1,4 +1,4 @@
-# Optimal Parameters based on Age:
+﻿# Optimal Parameters based on Age:
 
 This service provide a series of optimal parameter based on age and sex of a person. For an instance, it can be used for retrieving the optimal blood pressure for a male person who are 28 years old. This service exposes a series of method to read and update this parameters through a *SOAP* interface.
 
@@ -115,7 +115,7 @@ Delete an [AgeRange](#agerange) object.
 
 ***
 
-##Object description:
+## Object description:
 
 - <a name="parameter"></a>**Parameter**:
 
@@ -127,9 +127,59 @@ This object represent an optimal parameter and contains:
 - the sex of person which the parameter refers;
 - the [AgeRange](#agerange) of the parameter.
 
+
+The *Parameters* object is defined by the following XML schema:
+
+```xml
+<xs:schema xmlns:tns="http://soap.optimalparamters.myhealtylife/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0">
+
+    <xs:element name="parameters" type="parameter"/>
+
+    <xs:complexType name="parameter">
+        <xs:sequence>
+            <xs:element name="ageRange" type="ageRange" minOccurs="0"/>
+            <xs:element name="idParameter" type="xs:long"/>
+            <xs:element name="parameterName" type="xs:string" minOccurs="0"/>
+            <xs:element name="sex" type="xs:string" minOccurs="0"/>
+            <xs:element name="value" type="xs:double" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="ageRange">
+        <xs:sequence>
+            <xs:element name="fromAge" type="xs:int" minOccurs="0"/>
+            <xs:element name="idRange" type="xs:long"/>
+            <xs:element name="toAge" type="xs:int" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
+
+```
+
 ***
 
 - <a name="agerange"></a>**AgeRange**:
 
 This object contain two integer one which indicates the age which the range start for and the age which the rage reach.
+
+The *AgeRange* object is defined by the following XML schema:
+
+```xml
+<xs:schema xmlns:tns="http://soap.optimalparamters.myhealtylife/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0">
+
+    <xs:element name="ageRanges" type="ageRange"/>
+
+
+    <xs:complexType name="ageRange">
+        <xs:sequence>
+            <xs:element name="fromAge" type="xs:int" minOccurs="0"/>
+            <xs:element name="idRange" type="xs:long"/>
+            <xs:element name="toAge" type="xs:int" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
+
+```
 
